@@ -1,1 +1,1 @@
-Welcome to the RED wiki!
+Welcome to the RED wiki! By: MOHAMMED ISRAIL
